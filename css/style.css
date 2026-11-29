@@ -1383,6 +1383,7 @@ a.card-cta {
 }
 /* COURSE CARD FOOTER PRICE & PAYMENT OPTIONS BAR */
 .course-card-footer {
+  width: 100%;
   margin-top: 24px;
   padding-top: 18px;
   border-top: 1px solid var(--border);
@@ -1390,10 +1391,10 @@ a.card-cta {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  flex-wrap: wrap;
 }
 
 .course-price {
+  margin-left: auto;
   font-size: 1.2rem;
   font-weight: 700;
   color: var(--accent);
@@ -1407,7 +1408,7 @@ a.card-cta {
 }
 
 .payment-options-bar {
-  margin-top: 32px;
+  margin-top: 48px;
   padding: 24px 28px;
   background: var(--surface);
   border: 1px solid var(--border);
