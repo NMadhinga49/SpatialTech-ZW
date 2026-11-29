@@ -182,27 +182,48 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 });
-// Solutions dropdown click/tap support
-const solutionsDropdown = document.getElementById('solutionsDropdown');
-if (solutionsDropdown) {
-  const trigger = solutionsDropdown.querySelector('.nav-dropdown-trigger');
-  trigger.addEventListener('click', (e) => {
+// Custom SVG Menu & Nested Accordion Dropdowns
+const siteMenuWrap = document.getElementById('siteMenuWrap');
+const siteMenuToggle = document.getElementById('siteMenuToggle');
+const siteMenuPanel = document.getElementById('siteMenuPanel');
+
+if (siteMenuWrap && siteMenuToggle && siteMenuPanel) {
+  siteMenuToggle.addEventListener('click', (e) => {
     e.stopPropagation();
-    const isOpen = solutionsDropdown.classList.toggle('open');
-    trigger.setAttribute('aria-expanded', String(isOpen));
+    const isOpen = siteMenuPanel.classList.toggle('open');
+    siteMenuToggle.setAttribute('aria-expanded', String(isOpen));
   });
 
-  solutionsDropdown.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => {
-      solutionsDropdown.classList.remove('open');
-      trigger.setAttribute('aria-expanded', 'false');
+  // Toggle Technical Services & Academy nested lists
+  siteMenuPanel.querySelectorAll('.menu-accordion-btn').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const accordion = btn.closest('.menu-accordion');
+      const expanded = accordion.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(expanded));
     });
   });
 
+  // Close menu after selecting any destination link
+  siteMenuPanel.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      siteMenuPanel.classList.remove('open');
+      siteMenuToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Close menu when clicking outside or pressing Escape
   document.addEventListener('click', (e) => {
-    if (!solutionsDropdown.contains(e.target)) {
-      solutionsDropdown.classList.remove('open');
-      trigger.setAttribute('aria-expanded', 'false');
+    if (!siteMenuWrap.contains(e.target)) {
+      siteMenuPanel.classList.remove('open');
+      siteMenuToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      siteMenuPanel.classList.remove('open');
+      siteMenuToggle.setAttribute('aria-expanded', 'false');
     }
   });
 }

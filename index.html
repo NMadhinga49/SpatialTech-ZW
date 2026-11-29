@@ -11,12 +11,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/style.css?v=3" />
+  <link rel="stylesheet" href="css/style.css?v=4" />
 </head>
 <body>
 
   <!-- STICKY NAVIGATION -->
-  <header class="site-header">
+ <header class="site-header">
     <div class="container nav-inner">
       <a href="#" class="brand-mark" aria-label="SpatialTech Zimbabwe Home">
         <span class="brand-logo-wrap">
@@ -24,36 +24,10 @@
         </span>
       </a>
 
-      <nav class="nav-links" id="navLinks">
-        <div class="nav-dropdown" id="solutionsDropdown">
-          <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
-            <span>Solutions</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-          <div class="nav-dropdown-menu" role="menu">
-            <a href="#services" role="menuitem">
-              <strong>GIS & Surveying Services</strong>
-              <span>Spatial analysis, mapping & field survey deliverables</span>
-            </a>
-            <a href="#academy" role="menuitem">
-              <strong>Academy</strong>
-              <span>Hands-on GIS, remote sensing & spatial data training</span>
-            </a>
-            <a href="#web-studio" role="menuitem">
-              <strong>Web Studio</strong>
-              <span>Custom portfolio & technical websites</span>
-            </a>
-          </div>
-        </div>
-
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
       <div class="nav-actions">
         <button type="button" class="nav-service-btn" data-open-service>Request a Service</button>
+
+        <!-- SUN / MOON SVG THEME TOGGLE -->
         <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
           <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
@@ -71,7 +45,61 @@
           </svg>
           <span class="theme-label sr-only">Dark</span>
         </button>
-        <button id="menuToggle" class="icon-btn mobile-only" aria-label="Open menu">Menu</button>
+
+        <!-- CUSTOM BULLETED-LIST SVG MENU BUTTON -->
+        <div class="site-menu-wrap" id="siteMenuWrap">
+          <button type="button" id="siteMenuToggle" class="icon-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteMenuPanel">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <circle cx="4.5" cy="6" r="1.5"></circle>
+              <rect x="8.5" y="4.5" width="12.5" height="3" rx="1.5"></rect>
+              <circle cx="4.5" cy="12" r="1.5"></circle>
+              <rect x="8.5" y="10.5" width="12.5" height="3" rx="1.5"></rect>
+              <circle cx="4.5" cy="18" r="1.5"></circle>
+              <rect x="8.5" y="16.5" width="12.5" height="3" rx="1.5"></rect>
+            </svg>
+          </button>
+
+          <nav class="site-menu-panel" id="siteMenuPanel" aria-label="Main navigation">
+            <!-- 1. TECHNICAL SERVICES (NESTED LIST WITHOUT DESCRIPTIONS) -->
+            <div class="menu-accordion">
+              <button type="button" class="menu-accordion-btn" aria-expanded="false">
+                <span>Technical Services</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div class="menu-sublist">
+                <a href="#services">Land Surveying</a>
+                <a href="#services">GIS & Remote Sensing</a>
+                <a href="#services">CAD Drafting</a>
+                <a href="#web-studio">Web Portfolio & Studio</a>
+              </div>
+            </div>
+
+            <!-- 2. ACADEMY (WITH TESTIMONIALS DROP) -->
+            <div class="menu-accordion">
+              <button type="button" class="menu-accordion-btn" aria-expanded="false">
+                <span>Academy</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div class="menu-sublist">
+                <a href="#academy">Training Programs</a>
+                <a href="#testimonials">Testimonials</a>
+              </div>
+            </div>
+
+            <!-- 3. MAP GALLERY -->
+            <a href="#deliverables" class="menu-direct-link">Map Gallery</a>
+
+            <!-- 4. ABOUT -->
+            <a href="#about" class="menu-direct-link">About</a>
+
+            <!-- 5. CONTACT -->
+            <a href="#contact" class="menu-direct-link">Contact</a>
+          </nav>
+        </div>
       </div>
     </div>
   </header>
