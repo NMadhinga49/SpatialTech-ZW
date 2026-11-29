@@ -1463,3 +1463,18 @@ a.card-cta {
 .checkbox-label strong {
   color: var(--ink);
 }
+/* HERO ROADMAP ANNOUNCEMENT NOTE */
+.hero-roadmap-note {
+  margin: 16px 0 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+  line-height: 1.5;
+  max-width: 540px;
+}
+
+.hero-roadmap-note span {
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin-right: 4px;
+}
