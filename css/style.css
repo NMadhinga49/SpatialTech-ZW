@@ -1679,3 +1679,103 @@ a.card-cta {
     max-width: 480px;
   }
 }
+/* POLISHED TESTIMONIALS CARDS */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  max-width: 920px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.testimonials-grid .testimonial-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 14px;
+  padding: 26px 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.testimonial-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.testimonial-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 3px 9px;
+  border-radius: 5px;
+}
+
+.testimonial-quote-icon {
+  font-family: Georgia, serif;
+  font-size: 2.2rem;
+  line-height: 1;
+  color: var(--accent);
+  opacity: 0.75;
+}
+
+.testimonials-grid .testimonial-quote {
+  margin: 0 0 22px;
+  font-size: 0.93rem;
+  line-height: 1.68;
+  color: var(--ink);
+}
+
+.testimonial-author-row {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.testimonial-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.testimonial-author-row .testimonial-author {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.testimonial-author-row .testimonial-author strong {
+  display: block;
+  color: var(--accent);
+  font-size: 0.94rem;
+  margin-bottom: 2px;
+}
+
+.testimonial-author-row .testimonial-author span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+  }
+}
