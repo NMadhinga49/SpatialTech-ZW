@@ -1652,3 +1652,14 @@ a.card-cta {
 .academy-hero .hero-cta .btn:last-child {
   margin-left: auto !important;
 }
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
