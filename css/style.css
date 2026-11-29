@@ -1478,3 +1478,54 @@ a.card-cta {
   letter-spacing: 0.04em;
   margin-right: 4px;
 }
+/* ENGAGING HERO ROADMAP CALLOUT CARD */
+.hero-roadmap-card {
+  margin-top: 22px;
+  padding: 16px 20px;
+  max-width: 540px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.roadmap-card-header {
+  margin-bottom: 10px;
+}
+
+.roadmap-pill {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 3px 9px;
+  border-radius: 5px;
+}
+
+.roadmap-card-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.roadmap-mini-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.roadmap-mini-item svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.roadmap-mini-item strong {
+  color: var(--ink);
+  font-weight: 600;
+}
