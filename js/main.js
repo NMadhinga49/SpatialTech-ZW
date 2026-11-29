@@ -182,3 +182,27 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 });
+// Solutions dropdown click/tap support
+const solutionsDropdown = document.getElementById('solutionsDropdown');
+if (solutionsDropdown) {
+  const trigger = solutionsDropdown.querySelector('.nav-dropdown-trigger');
+  trigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = solutionsDropdown.classList.toggle('open');
+    trigger.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  solutionsDropdown.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      solutionsDropdown.classList.remove('open');
+      trigger.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!solutionsDropdown.contains(e.target)) {
+      solutionsDropdown.classList.remove('open');
+      trigger.setAttribute('aria-expanded', 'false');
+    }
+  });
+}
