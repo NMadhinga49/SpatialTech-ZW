@@ -1089,3 +1089,9 @@ body.dark #themeToggle .icon-sun { display: block; }
   flex-wrap: wrap;
   flex-shrink: 0;
 }
+/* OFFSET ANCHOR SCROLLS BELOW STICKY HEADER */
+.service-row-alt,
+.web-studio-strip,
+section[id] {
+  scroll-margin-top: 92px;
+}
