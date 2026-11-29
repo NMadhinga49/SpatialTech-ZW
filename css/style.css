@@ -1381,3 +1381,52 @@ a.card-cta {
 .payment-options-bar strong {
   color: var(--ink);
 }
+/* COURSE CARD FOOTER PRICE & PAYMENT OPTIONS BAR */
+.course-card-footer {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.course-price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.course-price span {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.payment-options-bar {
+  margin-top: 32px;
+  padding: 24px 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.payment-options-bar p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+  max-width: 680px;
+}
+
+.payment-options-bar strong {
+  color: var(--ink);
+}
