@@ -1603,3 +1603,15 @@ a.card-cta {
   align-items: center;
   gap: 20px;
 }
+/* HERO BUTTON SPACING & SINGLE-LINE ROADMAP CARD */
+.academy-hero .hero-cta {
+  margin-top: 28px !important;
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px !important;
+}
+
+.academy-hero .hero-cta .btn {
+  margin: 0 !important;
+}
