@@ -1779,3 +1779,14 @@ a.card-cta {
     max-width: 520px;
   }
 }
+/* TESTIMONIALS SECTION SPACING & CENTERED HEADER */
+#testimonials {
+  padding-top: 84px !important;
+  padding-bottom: 84px !important;
+}
+
+#testimonials .centered-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 44px;
+}
