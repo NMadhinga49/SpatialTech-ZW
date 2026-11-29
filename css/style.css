@@ -1630,3 +1630,24 @@ a.card-cta {
 .hero .hero-cta .btn {
   margin: 0 !important;
 }
+/* HERO BUTTON ALIGNMENT TO ROADMAP CARD EDGES */
+.hero .hero-cta,
+.academy-hero .hero-cta {
+  margin-top: 28px !important;
+  width: 100% !important;
+  max-width: 600px !important;
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between !important;
+}
+
+.hero .hero-cta .btn,
+.academy-hero .hero-cta .btn {
+  margin: 0 !important;
+}
+
+.hero .hero-cta .btn:last-child,
+.academy-hero .hero-cta .btn:last-child {
+  margin-left: auto !important;
+}
