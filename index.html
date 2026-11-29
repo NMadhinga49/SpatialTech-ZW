@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/style.css?v=6" />
+  <link rel="stylesheet" href="css/style.css?v=8" />
 </head>
 <body>
 
@@ -151,23 +151,23 @@
       </div>
     </section>
 
-    <!-- CORE SERVICES -->
-    <section id="services" class="section reveal">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Our Services</span>
-          <h2>End-to-end geospatial, surveying & digital solutions</h2>
-          <p class="section-intro">Select any service below to tell us about your project requirements and receive a tailored response within 24 hours.</p>
-        </div>
+   <!-- SERVICES SECTION -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Services</span>
+        <h2>End-to-end geospatial, surveying & digital solutions</h2>
+        <p class="section-intro">Select any service below to tell us about your project requirements and receive a tailored response within 24 hours.</p>
+      </div>
 
-        <div class="services-grid">
-          <!-- Service 1 -->
-          <article class="service-card">
-            <div class="service-top">
-              <span class="service-code mono">GIS & CARTOGRAPHY</span>
-              <h3>GIS Spatial Analysis & Cartography</h3>
-              <p>Publication-ready maps and spatial models engineered with metric precision in QGIS and ArcGIS using local and global coordinate systems (EPSG:32736, Lo 29°/31°).</p>
-            </div>
+      <div class="services-alt-container">
+
+        <!-- ROW 1: GIS Spatial Analysis & Cartography (Text Left, Image Right) -->
+        <div class="service-row-alt reveal">
+          <div class="service-content">
+            <span class="service-code mono">GIS & CARTOGRAPHY</span>
+            <h3>GIS Spatial Analysis & Cartography</h3>
+            <p>Publication-ready maps and spatial models engineered with metric precision in QGIS and ArcGIS using local and global coordinate systems (EPSG:32736, Lo 29°/31°).</p>
             <ul class="service-list">
               <li>Hypsometric terrain, slope suitability & watershed modeling</li>
               <li>Agro-ecological, soils, land-use & thematic mapping</li>
@@ -175,15 +175,18 @@
               <li>Python geospatial scripting & workflow automation</li>
             </ul>
             <button type="button" class="card-cta" data-open-service="GIS Spatial Analysis & Cartography">Request GIS & Mapping →</button>
-          </article>
+          </div>
+          <div class="service-image-box">
+            <img src="assets/landuse-landcover.png" alt="Land Use and Land Cover Spatial Analysis Illustration" />
+          </div>
+        </div>
 
-          <!-- Service 2 -->
-          <article class="service-card">
-            <div class="service-top">
-              <span class="service-code mono">FIELD & CAD</span>
-              <h3>Cadastral & Engineering Surveying</h3>
-              <p>Technical surveying support and CAD drafting bridging field observations with accurate engineering and land administration deliverables.</p>
-            </div>
+        <!-- ROW 2: Cadastral & Engineering Surveying (Image Left, Text Right) -->
+        <div class="service-row-alt reveal">
+          <div class="service-content">
+            <span class="service-code mono">FIELD & CAD</span>
+            <h3>Cadastral & Engineering Surveying</h3>
+            <p>Technical surveying support and CAD drafting bridging field observations with accurate engineering and land administration deliverables.</p>
             <ul class="service-list">
               <li>Boundary & subdivision survey drafting support</li>
               <li>Road, bridge & infrastructure setting-out assistance</li>
@@ -191,84 +194,45 @@
               <li>AutoCAD Civil 3D contour & earthwork volume profiles</li>
             </ul>
             <button type="button" class="card-cta" data-open-service="Cadastral & Engineering Surveying">Request Survey Support →</button>
-          </article>
-
-          <!-- Service 3 -->
-          <article class="service-card">
-            <div class="service-top">
-              <span class="service-code mono">EDUCATION & COHORTS</span>
-              <h3>QGIS Tutoring & Geospatial Training</h3>
-              <p>Hands-on, beginner-friendly training designed to take students, researchers, and working professionals from zero to confident spatial mapping.</p>
-            </div>
-            <ul class="service-list">
-              <li>Structured <em>QGIS for Beginners</em> cohort programs</li>
-              <li>1-on-1 personalized coaching for thesis or work projects</li>
-              <li>Practical modules on CRS, digitization & print layouts</li>
-              <li>Graded practical assignments & course transcripts</li>
-            </ul>
-            <button type="button" class="card-cta" data-open-service="QGIS Tutoring & Geospatial Training">Enquire About Training →</button>
-          </article>
-
-          <!-- Service 4 -->
-          <article class="service-card">
-            <div class="service-top">
-              <span class="service-code mono">WEB STUDIO</span>
-              <h3>Custom Portfolio Websites</h3>
-              <p>Clean, mobile-responsive personal portfolio websites built for engineers, graduates, creatives, and consultants who want to stand out online.</p>
-            </div>
-            <ul class="service-list">
-              <li>Tailored layout showcasing your CV, projects & credentials</li>
-              <li>Interactive light/dark modes & direct enquiry forms</li>
-              <li>Hosted fast with zero recurring monthly hosting fees</li>
-              <li>Designed, tested & launched in 3–5 business days</li>
-            </ul>
-            <div class="card-actions">
-              <button type="button" class="card-cta" data-open-service="Custom Portfolio Website">Request a Portfolio →</button>
-              <a href="https://nmadhinga49.github.io/" target="_blank" rel="noopener" class="card-secondary-link">Live Example ↗</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROOF OF PRECISION / FEATURED DELIVERABLES -->
-    <section class="section" style="padding-top: 0;">
-      <div class="container">
-        <div class="deliverables-header">
-          <div>
-            <span class="section-tag">Proof of Precision</span>
-            <h3 style="font-size: 1.45rem; margin: 0;">Recent geospatial & cartographic deliverables</h3>
           </div>
-          <a href="https://nmadhinga49.github.io/#projects" target="_blank" rel="noopener" class="text-link">View all 5 case studies ↗</a>
+          <div class="service-image-box">
+            <img src="assets/field-surveys.jpg" alt="Cadastral and Engineering Field Surveying Illustration" />
+          </div>
         </div>
 
-        <div class="deliverables-grid">
-          <a href="https://nmadhinga49.github.io/projects/gutu-hypsometric.html" target="_blank" rel="noopener" class="deliverable-card">
-            <img src="https://nmadhinga49.github.io/assets/maps/gutu-hypsometric.png" alt="Gutu District Hypsometric Terrain Map" loading="lazy" />
-            <div class="deliverable-info">
-              <span class="mono">EPSG:32736 · Terrain Modeling</span>
-              <b>Gutu District Hypsometric & Profile Analysis ↗</b>
-            </div>
-          </a>
-
-          <a href="https://nmadhinga49.github.io/projects/hurungwe-slope.html" target="_blank" rel="noopener" class="deliverable-card">
-            <img src="https://nmadhinga49.github.io/assets/maps/hurungwe-slope.png" alt="Hurungwe District Slope Suitability Map" loading="lazy" />
-            <div class="deliverable-info">
-              <span class="mono">Lo 29° · Engineering Suitability</span>
-              <b>Hurungwe District Slope Classification ↗</b>
-            </div>
-          </a>
-
-          <a href="https://nmadhinga49.github.io/projects/zaka-soils.html" target="_blank" rel="noopener" class="deliverable-card">
-            <img src="https://nmadhinga49.github.io/assets/maps/zaka-soils.png" alt="Zaka District Soils and Agro-Ecological Map" loading="lazy" />
-            <div class="deliverable-info">
-              <span class="mono">FAO Pedology · Land Planning</span>
-              <b>Zaka District Soils & Farming Regions ↗</b>
-            </div>
-          </a>
+        <!-- ROW 3: Academy & Career Guidance (Text Left, Image Right) -->
+        <div class="service-row-alt reveal" id="academy">
+          <div class="service-content">
+            <span class="service-code mono">ACADEMY & CAREER GUIDANCE</span>
+            <h3>Academy & Career Guidance</h3>
+            <p>Instructor-led cohorts and practical mentorship designed to help students, researchers, and teams build real-world spatial analysis capabilities.</p>
+            <ul class="service-list">
+              <li>Structured QGIS, Global Mapper & ArcGIS training cohorts</li>
+              <li>Satellite image processing & Remote Sensing fundamentals</li>
+              <li>Hands-on spatial data workflows with practical project tasks</li>
+              <li>One-on-one project guidance & technical portfolio coaching</li>
+            </ul>
+            <button type="button" class="card-cta" data-open-service="Academy & Career Guidance">Inquire About Training →</button>
+          </div>
+          <div class="service-image-box">
+            <img src="assets/mentorship.png" alt="GIS Academy and Mentorship Illustration" />
+          </div>
         </div>
+
       </div>
-    </section>
+
+      <!-- WEB STUDIO CALLOUT BAR (Keeps #web-studio menu link active without needing a 4th image) -->
+      <!-- WEB STUDIO CALLOUT BAR -->
+      <div class="web-studio-strip" id="web-studio">
+        <div>
+          <span class="service-code mono" style="margin-bottom: 8px;">WEB STUDIO</span>
+          <h3 style="margin-bottom: 6px; font-size: 1.25rem;">Technical & Portfolio Websites</h3>
+          <p style="margin: 0; font-size: 0.9rem; color: var(--muted); max-width: 660px;">Custom, responsive web portfolios and project showcase sites built for surveyors, GIS analysts, engineers, and technical consultants.</p>
+        </div>
+        <button type="button" class="card-cta" data-open-service="Custom Portfolio Website">Request Web Studio →</button>
+      </div>
+    </div>
+  </section>
 
     <!-- SPATIALTECH ACADEMY -->
     <section id="academy" class="section section-alt reveal">

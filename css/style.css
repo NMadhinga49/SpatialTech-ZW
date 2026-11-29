@@ -981,3 +981,16 @@ body.dark #themeToggle .icon-sun { display: block; }
     height: 34px;
   }
 }
+.web-studio-strip {
+  margin-top: 56px;
+  padding: 28px 32px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  box-shadow: var(--shadow-sm);
+}
