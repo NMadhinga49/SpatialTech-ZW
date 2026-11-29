@@ -1431,3 +1431,35 @@ a.card-cta {
 .payment-options-bar strong {
   color: var(--ink);
 }
+/* FORM PAID ACKNOWLEDGMENT CHECKBOX */
+.form-checkbox-group {
+  margin-top: 4px;
+  padding: 12px 14px;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.checkbox-label strong {
+  color: var(--ink);
+}
