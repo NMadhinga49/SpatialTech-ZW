@@ -1488,6 +1488,7 @@ a.card-cta {
   border-left: 3px solid var(--accent);
   border-radius: 12px;
   box-shadow: var(--shadow-sm);
+  scroll-margin-top: 130px;
 }
 
 .roadmap-card-header {
