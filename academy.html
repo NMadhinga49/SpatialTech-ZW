@@ -136,7 +136,10 @@
           <!-- COURSE 1: QGIS FOR BEGINNERS -->
           <article class="course-card">
             <div class="course-card-top">
-              <span class="course-badge badge-available mono">AVAILABLE NOW · FOUNDATIONAL</span>
+              <div class="course-card-meta">
+                <span class="course-badge badge-available mono">AVAILABLE NOW · FOUNDATIONAL</span>
+                <span class="course-price mono">$20<span>/week</span></span>
+              </div>
               <h3>QGIS for Beginners</h3>
               <p>A structured, step-by-step introduction to Geographic Information Systems—taking you from software installation and coordinate systems to clean, publication-ready cartographic maps.</p>
               <ul class="service-list">
@@ -147,14 +150,17 @@
               </ul>
             </div>
             <div class="course-card-footer">
-              <button type="button" class="btn btn-primary" data-enroll-course="QGIS for Beginners">Enroll in QGIS for Beginners →</button>
+              <button type="button" class="btn btn-primary" data-enroll-course="QGIS for Beginners ($20/week)">Enroll in QGIS for Beginners →</button>
             </div>
           </article>
 
           <!-- COURSE 2: QGIS FOR MONITORING & EVALUATION -->
           <article class="course-card">
             <div class="course-card-top">
-              <span class="course-badge badge-available mono">AVAILABLE NOW · APPLIED M&E</span>
+              <div class="course-card-meta">
+                <span class="course-badge badge-available mono">AVAILABLE NOW · APPLIED M&E</span>
+                <span class="course-price mono">$50<span>/week</span></span>
+              </div>
               <h3>QGIS for Monitoring & Evaluation</h3>
               <p>Built for M&E practitioners, NGOs, and program teams who need to map project coverage, track field indicators geographically, and produce clear spatial reports for stakeholders.</p>
               <ul class="service-list">
@@ -165,9 +171,19 @@
               </ul>
             </div>
             <div class="course-card-footer">
-              <button type="button" class="btn btn-primary" data-enroll-course="QGIS for Monitoring & Evaluation">Enroll in QGIS for M&E →</button>
+              <button type="button" class="btn btn-primary" data-enroll-course="QGIS for Monitoring & Evaluation ($50/week)">Enroll in QGIS for M&E →</button>
             </div>
           </article>
+        </div>
+
+        <!-- PAYMENT OPTIONS BAR -->
+        <div class="payment-options-bar">
+          <div>
+            <span class="service-code mono" style="margin-bottom: 6px;">FLEXIBLE WEEKLY BILLING</span>
+            <p>Pay weekly as you progress through the cohort. Accepted payment methods: <strong>EcoCash (USD)</strong>, <strong>InnBucks</strong>, <strong>Bank Transfer</strong>, or direct arrangement via WhatsApp upon registration.</p>
+          </div>
+          <a href="https://wa.me/263776789729?text=Hello%20SpatialTech%20Zimbabwe%2C%20I%20would%20like%20to%20inquire%20about%20course%20payment%20details." target="_blank" rel="noopener noreferrer" class="card-secondary-link">Ask About Payment on WhatsApp ↗</a>
+        </div>
         </div>
       </div>
     </section>
@@ -298,13 +314,26 @@
         <form class="inquiry-form" id="academyEnrollForm">
           <div class="form-group">
             <label for="selectedCourse">Program / Track <span class="req-star">*</span></label>
+            <div class="form-group">
+            <label for="selectedCourse">Program / Track <span class="req-star">*</span></label>
             <select id="selectedCourse" name="course" required>
-              <option value="QGIS for Beginners">QGIS for Beginners (Available Now)</option>
-              <option value="QGIS for Monitoring & Evaluation">QGIS for Monitoring & Evaluation (Available Now)</option>
-              <option value="January 2027: RustGIS for Beginners">January 2027: RustGIS for Beginners</option>
-              <option value="January 2027: ArcGIS for Beginners">January 2027: ArcGIS for Beginners</option>
+              <option value="QGIS for Beginners ($20/week)">QGIS for Beginners — $20/week (Available Now)</option>
+              <option value="QGIS for Monitoring & Evaluation ($50/week)">QGIS for Monitoring & Evaluation — $50/week (Available Now)</option>
+              <option value="January 2027: RustGIS for Beginners">January 2027: RustGIS for Beginners (Waitlist)</option>
+              <option value="January 2027: ArcGIS for Beginners">January 2027: ArcGIS for Beginners (Waitlist)</option>
               <option value="Waitlist: Remote Sensing & Land-Use Classification">Waitlist: Remote Sensing & Land-Use Classification</option>
             </select>
+          </div>
+
+          <div class="form-group">
+            <label for="paymentMethod">Preferred Payment Option <span class="req-star">*</span></label>
+            <select id="paymentMethod" name="payment_method" required>
+              <option value="EcoCash (USD)">EcoCash (USD)</option>
+              <option value="InnBucks">InnBucks</option>
+              <option value="Bank Transfer / Invoice">Bank Transfer / Organizational Invoice</option>
+              <option value="Waitlist Only (No Payment Yet)">Waitlist Only (January 2027 / Upcoming)</option>
+            </select>
+          </div>
           </div>
 
           <div class="form-group">
