@@ -814,12 +814,22 @@ body.dark .btn-primary { color: #121820; }
   .hero-cta { flex-direction: column; }
   .hero-cta .btn { width: 100%; }
 }
-/* SVG MENU BUTTON & NESTED DROPDOWN PANEL */
+/* CENTERED SVG MENU BUTTON & NESTED DROPDOWN PANEL */
 .site-menu-wrap {
   position: relative;
 }
 
-#siteMenuToggle,
+#siteMenuToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 14px;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
 #themeToggle {
   display: inline-flex;
   align-items: center;
@@ -837,7 +847,8 @@ body.dark .btn-primary { color: #121820; }
 .site-menu-panel {
   position: absolute;
   top: calc(100% + 10px);
-  right: 0;
+  left: 50%;
+  transform: translateX(-50%);
   width: 248px;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -941,4 +952,17 @@ body.dark #themeToggle .icon-sun { display: block; }
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border: 0;
+}
+
+@media (max-width: 600px) {
+  #siteMenuToggle {
+    height: 34px;
+    padding: 0 10px;
+    gap: 6px;
+    font-size: 0.78rem;
+  }
+  #themeToggle {
+    width: 34px;
+    height: 34px;
+  }
 }
