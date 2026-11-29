@@ -1580,3 +1580,18 @@ a.card-cta {
   color: var(--ink);
   font-weight: 600;
 }
+/* HERO BUTTON SPACING & SINGLE-LINE ROADMAP CARD */
+.academy-hero .hero-cta {
+  margin-top: 28px;
+}
+
+.hero-roadmap-card {
+  margin-top: 38px;
+  padding: 18px 22px;
+  max-width: 600px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+}
