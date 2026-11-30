@@ -1864,3 +1864,49 @@ a.testimonial-avatar:hover {
     max-width: 600px;
   }
 }
+/* CROPPED FEATURED IMAGE & TESTIMONIAL QUOTE INSIDE HERO CARD */
+.featured-image-frame {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-alt);
+  height: 275px;
+}
+
+.featured-image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.featured-quote-box {
+  margin-top: 16px;
+}
+
+.featured-quote-text {
+  margin: 0 0 14px;
+  font-size: 0.91rem;
+  line-height: 1.62;
+  color: var(--ink);
+  font-style: italic;
+}
+
+.featured-author {
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.featured-author strong {
+  display: block;
+  font-size: 0.93rem;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+
+.featured-author span {
+  display: block;
+  font-size: 0.79rem;
+  color: var(--muted);
+}
