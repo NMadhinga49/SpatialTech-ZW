@@ -1926,3 +1926,106 @@ a.testimonial-avatar:hover {
     max-width: 540px;
   }
 }
+/* SINGLE-CARD HORIZONTAL TESTIMONIAL CAROUSEL */
+.testimonial-carousel {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.testimonial-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  gap: 24px;
+  align-items: center;
+  scrollbar-width: none;
+}
+
+.testimonial-track::-webkit-scrollbar {
+  display: none;
+}
+
+.testimonial-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+  box-sizing: border-box;
+}
+
+.testimonial-slide .testimonial-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 16px;
+  padding: 32px 36px;
+  box-shadow: var(--shadow-sm);
+}
+
+.testimonial-slide .testimonial-quote {
+  margin: 0 0 24px;
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: var(--ink);
+}
+
+.testimonial-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.carousel-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--accent);
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.carousel-btn:hover {
+  background: var(--accent);
+  color: #0b111e;
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.carousel-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.carousel-dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: var(--border);
+  cursor: pointer;
+  transition: width 0.25s ease, background 0.25s ease;
+}
+
+.carousel-dot.active {
+  width: 26px;
+  background: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .testimonial-slide .testimonial-card {
+    padding: 24px 22px;
+  }
+
+  .testimonial-slide .testimonial-quote {
+    font-size: 0.93rem;
+  }
+}
